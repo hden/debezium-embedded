@@ -8,7 +8,7 @@
                  [io.debezium/debezium-embedded "3.7.1.Final"]]
   :plugins [[lein-cloverage "1.2.4"]]
   :profiles {:dev {:global-vars {*warn-on-reflection* true}
-                   :dependencies [[funcool/promesa "12.0.1"]
+                   :dependencies [[funcool/promesa "12.1.0-809"]
                                   ;; [org.slf4j/slf4j-simple "2.0.20"]
                                   [io.debezium/debezium-connector-postgres "3.7.1.Final"]]}}
   :repl-options {:init-ns debezium-embedded.core})

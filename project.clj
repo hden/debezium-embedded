@@ -5,7 +5,7 @@
             :url "http://www.apache.org/licenses/LICENSE-2.0"}
   :dependencies [[org.clojure/clojure "1.12.8"]
                  [camel-snake-kebab "0.4.3"]
-                 [io.debezium/debezium-embedded "3.7.1.Final"]]
+                 [io.debezium/debezium-embedded "3.8.0.Final"]]
   :plugins [[lein-cloverage "1.2.4"]]
   :profiles {:dev {:global-vars {*warn-on-reflection* true}
                    :dependencies [[funcool/promesa "12.1.0-809"]
